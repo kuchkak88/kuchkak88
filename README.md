@@ -1,8 +1,9 @@
-- 👋 Hi, I’m Nodir
-- 👀 I’m interested in coding(working on learning more), manual QA testing (Automation study in progress) and in all digital technology.
-- 🌱 I’m already AWS Cloud Practitioner certified and currently learning AWS Architecture along with Playwright automation.
+# Hi, I'm Nodir Buriev 👋
 
-<!---
-kuchkak88/kuchkak88 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**QA Engineer with nearly 5 years of experience in SaaS testing (manual, API, and SQL), building my automation skills with Playwright and TypeScript.**
+
+- 🔍 Experience: functional, regression, and integration testing; API validation with Postman and SQL
+- 🛠️ Portfolio: [QA Automation Portfolio](https://github.com/kuchkak88/qa-automation-portfolio) with Playwright/TypeScript, Page Object Model, GitHub Actions CI, UI tests on Sauce Demo and API tests on Restful-Booker
+- 📜 AWS Certified Cloud Practitioner
+- 💼 Open to QA Engineer roles (manual and hybrid)
+- 🔗 [LinkedIn](https://linkedin.com/in/nodirburiev)
